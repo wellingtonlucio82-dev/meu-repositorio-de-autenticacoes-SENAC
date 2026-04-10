@@ -1,4 +1,9 @@
 # meu-repositorio-de-autenticacoes-SENAC
 
 repositorios de aulas do SENAC
-#wellington lucio
+wellingtonlucio82-dev
+
+# wellington Lucio
+
+1. Autenticação via nome de usuario e senha;
+2. Autenticação via Token e acesso pessoal;
